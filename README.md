@@ -1,86 +1,18 @@
-HEAD
 # Automation & Engineering Management Portfolio
 
-## Overview
-This repository contains a curated set of end-to-end projects designed to demonstrate leadership, systems thinking, and delivery capability within automation, operations, and engineering management roles.
+Independent professional portfolio by Victor Olaye, demonstrating engineering management methods through illustrative scenarios rather than employer production records.
 
-Each project is executed start-to-finish with clear governance, documented decisions, measurable outcomes, and executive-ready outputs.
+## Project index
 
-The focus is not on tooling alone, but on:
-- Strategic thinking
-- Operational excellence
-- Risk and cost awareness
-- Stakeholder communication
-- Sustainable delivery models
+| Project | Focus |
+| --- | --- |
+| [Automation operations excellence](01-automation-operations-excellence/) | Preventive maintenance, incident management, MTTR, MTBF, availability and risk |
+| [Smart factory and digital twin](02-smart-factory-digital-twin/) | PLC, SCADA, WCS and MES integration concepts, resilience and implementation planning |
+| [Engineering management toolkit](03-engineering-management-toolkit/) | RACI, RAID, decisions, change control and stakeholder coordination |
+| [Data-driven operations improvement](04-data-driven-operations-improvement/) | Synthetic data, root-cause analysis and improvement recommendations |
 
-All projects are completed using free tools and local development environments.
+## Approach
 
-## Project Index
+Review the documentation in each project directory. Examples demonstrate structured decision-making, operational risk management and technical leadership. Completion and performance claims require supporting evidence; this README does not certify production deployment.
 
-### 01. Automation Operations Excellence Programme
-A comprehensive operations improvement programme focused on automation environments.
-
-**Core themes**
-- Preventive maintenance strategy
-- Incident and escalation management
-- KPI frameworks (MTTR, MTBF, availability)
-- Risk registers and mitigation
-- Continuous improvement model
-
-**Outcome**
-An executive-ready operations playbook suitable for Automation Manager or Operations Manager roles.
- **NOTE:"This project is completed**
-
-### 02. Smart Factory / Warehouse Automation Digital Twin
-A conceptual and technical system design for a modern automated facility.
-
-**Core themes**
-- PLC, SCADA, WCS, MES interaction models
-- Data flows and event-driven architecture
-- Failure modes and resilience planning
-- Cybersecurity and safety considerations
-- Multi-phase implementation roadmap
-
-**Outcome**
-A strategic digital twin design demonstrating systems-level leadership.
-
-### 03. Engineering Management Toolkit
-A reusable toolkit that defines how technical teams are led and governed.
-
-**Core themes**
-- RACI and responsibility models
-- RAID and decision logs
-- Change and incident management templates
-- Sprint planning and delivery tracking
-- Communication and stakeholder updates
-
-**Outcome**
-A practical management operating system for engineering leaders.
-**Status-Project Completed**
-
-### 04. Data-Driven Operations Improvement
-An analytical project demonstrating how data informs operational decisions.
-
-**Core themes**
-- Synthetic operations data modelling
-- Root cause analysis
-- Downtime and cost-of-failure analysis
-- Performance improvement recommendations
-- Evidence-based decision making
-
-**Outcome**
-A data-backed improvement case aligned with automation and operations leadership.
-
-## Delivery Principles
-- Zero cloud cost
-- No external hardware required
-- Laptop-only execution
-- Governance-first approach
-- Finish one project before starting the next
-
-## Author
-Victor Olaye  
-Automation & Engineering Leadership Portfolio
-
-# automation-management-portfolio
- 631bc12c0203fc91a0fec91eef2b45c740c9a51b
+[Professional website](https://victorolaye.com)
